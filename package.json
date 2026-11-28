@@ -1,0 +1,50 @@
+{
+  "name": "pokemon-pinball-adventure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prepare-sites-build.mjs",
+    "preview": "vite preview",
+    "test:sites": "node --test tests/sites-worker.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run src",
+    "build:offline": "node scripts/build-offline.mjs",
+    "test:offline": "node --test tests/offline-build.test.mjs",
+    "build:web": "vite build && node scripts/prepare-sites-build.mjs",
+    "build:release": "npm run licenses && npm run build:web && npm run build:offline && node scripts/prepare-release.mjs",
+    "verify:release": "node scripts/verify-release.mjs",
+    "licenses": "node scripts/collect-licenses.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "@vitejs/plugin-react": "5.0.4",
+    "dseg": "^0.46.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "^0.186.1",
+    "vite": "6.4.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.186.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  },
+  "description": "A desktop 3D pinball adventure with shared physics geometry and a self-contained offline build.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "homepage": "https://lonelydoctor.github.io/pokemon-pinball-adventure/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lonelydoctor/pokemon-pinball-adventure.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lonelydoctor/pokemon-pinball-adventure/issues"
+  }
+}

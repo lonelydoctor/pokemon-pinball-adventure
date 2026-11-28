@@ -1,0 +1,155 @@
+{
+  "forest-intro": {
+    "duration": 4.68,
+    "text": "咦，草丛里有动静！皮卡丘，我们去看看吧！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "forest-end": {
+    "duration": 5.88,
+    "text": "太好了，妙蛙种子也来啦！伙伴又多了一个，去湖畔看看吧！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "lake-intro": {
+    "duration": 4.656,
+    "text": "湖面亮晶晶的。杰尼龟，一起来练练手吧！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "lake-end": {
+    "duration": 5.064,
+    "text": "杰尼龟，配合得真棒！伙伴们，向山地出发！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "mountain-intro": {
+    "duration": 5.52,
+    "text": "山风吹起来啦。前面会遇见谁呢？一起去看看！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "mountain-end": {
+    "duration": 6.72,
+    "text": "小火龙也加入啦！等等……火箭队来了。伙伴们，准备迎战！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "-3%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "rocket-intro": {
+    "duration": 6.552,
+    "text": "火箭队就在前面。伙伴们，稳住！我们一起把他们赶走！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "-5%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "rocket-end": {
+    "duration": 5.976,
+    "text": "赢啦！冒险徽章到手！伙伴们，下一次冒险再见！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "forest-discovered": {
+    "duration": 4.608,
+    "text": "皮卡丘，找到妙蛙种子啦！我们轻轻靠近。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "forest-catch": {
+    "duration": 3.744,
+    "text": "妙蛙种子别怕，我们想和你一起冒险！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "lake-trained": {
+    "duration": 4.968,
+    "text": "妙蛙种子也在加油。杰尼龟，轮到我们配合啦！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "lake-paired": {
+    "duration": 4.92,
+    "text": "左边接右边，漂亮！杰尼龟，节奏找到了！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "mountain-scouted": {
+    "duration": 4.8,
+    "text": "皮卡丘看见前面的路啦。小火龙，我们来啦！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "mountain-challenge": {
+    "duration": 4.152,
+    "text": "妙蛙种子、杰尼龟，一起为小火龙加油！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "+0%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "rocket-qualified": {
+    "duration": 5.256,
+    "text": "伙伴们，火箭队露出破绽了。喵喵就在前面！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "-5%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "rocket-multiball": {
+    "duration": 4.608,
+    "text": "三球一起上！皮卡丘，大家跟紧节奏！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "-3%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  },
+  "rocket-capture": {
+    "duration": 4.656,
+    "text": "线路全亮了！最后一步，瞄准精灵球！",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "source": "Microsoft Edge online speech via edge-tts 7.3.1",
+    "rate": "-3%",
+    "target_lufs": -18,
+    "target_peak_dbfs": -2
+  }
+}

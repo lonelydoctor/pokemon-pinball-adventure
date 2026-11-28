@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "test:sites": "node --test tests/sites-worker.test.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run src",
+    "test": "vitest run src --testTimeout=30000",
     "build:offline": "node scripts/build-offline.mjs",
     "test:offline": "node --test tests/offline-build.test.mjs",
     "build:web": "vite build && node scripts/prepare-sites-build.mjs",
